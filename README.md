@@ -8,4 +8,7 @@ Practical release checklists for static websites.
 - [Not-Found Page Release Review](docs/not-found-page-release-review.md)
 - [Page Metadata Release Review](docs/page-metadata-release-review.md)
 - [Robots Directive Release Review](docs/robots-directive-release-review.md)
+- [Contact Link Publishing Review](docs/contact-link-publishing-review.md)
+- [Public Documentation Change Log](docs/public-documentation-change-log.md)
+- [Translated Page Parity Review](docs/translated-page-parity-review.md)
 <!-- github-publisher:index:end -->
