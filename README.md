@@ -23,4 +23,7 @@ Practical release checklists for static websites.
 - [Descriptive Link Label Audit](docs/descriptive-link-label-audit.md)
 - [HTML Character Encoding Smoke Test](docs/html-character-encoding-smoke-test.md)
 - [Printable Guide Layout Review](docs/printable-guide-layout-review.md)
+- [Footer Publication Date Review](docs/footer-publication-date-review.md)
+- [Static Asset Filename Case Audit](docs/static-asset-filename-case-audit.md)
+- [Static Page Button State Review](docs/static-page-button-state-review.md)
 <!-- github-publisher:index:end -->
