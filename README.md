@@ -14,4 +14,7 @@ Practical release checklists for static websites.
 - [Mobile Content Overflow Review](docs/mobile-content-overflow-review.md)
 - [Static Heading Outline Review](docs/static-heading-outline-review.md)
 - [Static Release Rollback Log](docs/static-release-rollback-log.md)
+- [Cross-Template Breadcrumb Release Review](docs/cross-template-breadcrumb-release-review.md)
+- [Download File Label and Version Review](docs/download-file-label-and-version-review.md)
+- [Publish Artifact Allowlist Review](docs/publish-artifact-allowlist-review.md)
 <!-- github-publisher:index:end -->
