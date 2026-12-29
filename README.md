@@ -17,4 +17,7 @@ Practical release checklists for static websites.
 - [Cross-Template Breadcrumb Release Review](docs/cross-template-breadcrumb-release-review.md)
 - [Download File Label and Version Review](docs/download-file-label-and-version-review.md)
 - [Publish Artifact Allowlist Review](docs/publish-artifact-allowlist-review.md)
+- [Fallback Font Readability Review](docs/fallback-font-readability-review.md)
+- [Regional Disclosure Template Review](docs/regional-disclosure-template-review.md)
+- [Static Release MIME Type Review](docs/static-release-mime-type-review.md)
 <!-- github-publisher:index:end -->
