@@ -20,4 +20,7 @@ Practical release checklists for static websites.
 - [Fallback Font Readability Review](docs/fallback-font-readability-review.md)
 - [Regional Disclosure Template Review](docs/regional-disclosure-template-review.md)
 - [Static Release MIME Type Review](docs/static-release-mime-type-review.md)
+- [Descriptive Link Label Audit](docs/descriptive-link-label-audit.md)
+- [HTML Character Encoding Smoke Test](docs/html-character-encoding-smoke-test.md)
+- [Printable Guide Layout Review](docs/printable-guide-layout-review.md)
 <!-- github-publisher:index:end -->
