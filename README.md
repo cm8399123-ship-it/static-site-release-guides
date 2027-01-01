@@ -26,4 +26,7 @@ Practical release checklists for static websites.
 - [Footer Publication Date Review](docs/footer-publication-date-review.md)
 - [Static Asset Filename Case Audit](docs/static-asset-filename-case-audit.md)
 - [Static Page Button State Review](docs/static-page-button-state-review.md)
+- [Long Translation Layout Release Check](docs/long-translation-layout-release-check.md)
+- [Print Stylesheet Release Review](docs/print-stylesheet-release-review.md)
+- [Static Search Index Freshness Review](docs/static-search-index-freshness-review.md)
 <!-- github-publisher:index:end -->
