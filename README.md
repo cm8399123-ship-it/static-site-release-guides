@@ -29,4 +29,7 @@ Practical release checklists for static websites.
 - [Long Translation Layout Release Check](docs/long-translation-layout-release-check.md)
 - [Print Stylesheet Release Review](docs/print-stylesheet-release-review.md)
 - [Static Search Index Freshness Review](docs/static-search-index-freshness-review.md)
+- [Responsive Image Crop Release Review](docs/responsive-image-crop-release-review.md)
+- [Static Font Fallback Release Review](docs/static-font-fallback-release-review.md)
+- [Static Release Rollback Drill](docs/static-release-rollback-drill.md)
 <!-- github-publisher:index:end -->
